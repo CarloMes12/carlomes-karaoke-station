@@ -1,4 +1,4 @@
-# Carlo.Mes Karaoke Station · V1.0 Premium
+# Carlo.Mes Karaoke Station · V1.2 Premium
 
 Tre pagine statiche in modalità esclusivamente reale, con un database Supabase indipendente dalla Music Station:
 
