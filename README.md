@@ -1,6 +1,6 @@
 # Carlo.Mes Karaoke Station · V1.0 Premium
 
-Tre pagine statiche, con un database Supabase indipendente dalla Music Station:
+Tre pagine statiche in modalità esclusivamente reale, con un database Supabase indipendente dalla Music Station:
 
 - `index.html`: richieste, ricerca dei brani, più cantanti, posizione delle proprie richieste.
 - `dj.html`: regia, coda, avvio/fine manuali, copia per Grinta PC, archivio, storico, impostazioni.
@@ -16,8 +16,8 @@ La regia controlla l'archivio ogni 60 secondi; tieni aperta la pagina. Se il bro
 
 Dopo la prima scansione abilita Richieste aperte nella regia. Copia il brano e incollalo in Grinta PC. Avvia la base manualmente; premi Canzone partita e, al termine, Canzone conclusa. Grinta PC non viene comandato dal sito.
 
-## Modalità demo
-Apri dj.html?demo=1, index.html?demo=1 e screen.html?demo=1 nello stesso browser. Archivio dimostrativo di dieci titoli, coda locale condivisa tra schede tramite localStorage. La demo non scrive sul database e non comunica tra dispositivi. Il QR rimanda sempre al cliente reale.
+## Build
+Eseguire `python build.py` dopo ogni modifica a core.js, ui.js, config.js o style.css. Le tre pagine includono JavaScript e CSS nello stesso documento per evitare conflitti di versione e cache.
 
 ## Backend
 `schema.sql` contiene la struttura iniziale e le policy RLS. È già stata applicata al nuovo progetto; non rieseguirla. Il setup monouso è stato configurato separatamente nella base dati e non è incluso nel repository. `config.js` contiene solamente l'URL del progetto e la chiave pubblicabile, mai una chiave segreta. Sincronizzazione mediante polling di due secondi, senza riproduzione automatica. Il catalogo è aggiornato per generazioni, così un upload incompleto non sostituisce l'archivio attivo.
